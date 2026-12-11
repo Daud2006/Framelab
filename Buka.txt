@@ -1,0 +1,21 @@
+PANDUAN MEMBUKA APLIKASI FRAMELAB
+
+1. Jika ini pertama kali menjalankan aplikasi, klik dua kali:
+   instal_windows.bat
+
+   Tunggu sampai proses instalasi selesai.
+
+2. Untuk membuka aplikasi, klik dua kali:
+   jalankan_windows.bat
+
+3. Browser biasanya terbuka otomatis. Jika tidak, buka alamat:
+   http://localhost:8501
+
+4. Untuk menghentikan aplikasi, kembali ke jendela Command Prompt lalu tekan:
+   Ctrl + C
+
+Catatan:
+- Jangan menghapus folder .venv.
+- Jangan menutup Command Prompt selama aplikasi digunakan.
+- XAMPP tidak diperlukan.
+- Jika muncul error, salin pesan error dari Command Prompt.
